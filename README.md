@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://pypi.org/project/visiometry/"><img alt="PyPI" src="https://img.shields.io/pypi/v/visiometry?logo=pypi&logoColor=white&label=PyPI&color=3775A9"></a>
-  <a href="https://pypi.org/project/visiometry/"><img alt="Python" src="https://img.shields.io/pypi/pyversions/visiometry?logo=python&logoColor=white"></a>
+  <a href="https://pypi.org/project/visiometry/"><img alt="PyPI" src="https://img.shields.io/pypi/v/visiometry?logo=pypi&logoColor=white&label=PyPI&color=3775A9&cacheSeconds=3600"></a>
+  <a href="https://pypi.org/project/visiometry/"><img alt="Python" src="https://img.shields.io/pypi/pyversions/visiometry?logo=python&logoColor=white&cacheSeconds=3600"></a>
   <a href="https://github.com/ErenKaymakci/visiometry/blob/main/LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache%202.0-blue"></a>
   <img alt="Dependencies" src="https://img.shields.io/badge/deps-numpy%20%7C%20scipy-blue">
 </p>
