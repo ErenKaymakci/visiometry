@@ -224,7 +224,7 @@ visiometry-gui [image]           # or: python -m visiometry.gui [image]
 ```
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ErenKaymakci/visiometry/main/docs/images/explorer.png" width="850"
+  <img src="https://github.com/ErenKaymakci/visiometry/raw/main/docs/images/explorer.png" width="850"
        alt="visiometry explorer: calipers and fitted circle, edge profile of one caliper, residuals">
 </p>
 
