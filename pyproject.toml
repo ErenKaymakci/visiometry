@@ -1,0 +1,69 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "visiometry"
+dynamic = ["version"]
+description = "Subpixel-accurate dimensional measurement in images: circles, ellipses, lines and rectangles."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Eren" }]
+keywords = ["metrology", "machine-vision", "subpixel", "caliper", "circle", "ellipse", "line", "rectangle", "ransac"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Manufacturing",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+dependencies = ["numpy>=1.23", "scipy>=1.9"]
+
+[project.optional-dependencies]
+image = ["Pillow>=9"]          # imread for PNG/JPEG/TIFF
+gui = ["matplotlib>=3.5"]      # visiometry-gui (Tkinter ships with Python)
+dev = ["pytest>=7", "ruff>=0.5"]
+
+[project.gui-scripts]
+visiometry-gui = "visiometry.gui:main"
+
+[project.urls]
+Homepage = "https://github.com/ErenKaymakci/visiometry"
+Issues = "https://github.com/ErenKaymakci/visiometry/issues"
+Changelog = "https://github.com/ErenKaymakci/visiometry/blob/main/CHANGELOG.md"
+
+[tool.hatch.version]
+path = "src/visiometry/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/visiometry"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "src/visiometry",
+    "tests",
+    "benchmarks/*.py",
+    "benchmarks/*.md",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "NPY"]

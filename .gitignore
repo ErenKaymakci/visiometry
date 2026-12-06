@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+*.spec
+outputImages/
+*.exe
+wheelhouse/
+.venv*/
+evaluationdataset/
+
+# Test images and data stay local (not published)
+testsample/
+
+# Upload credentials must never be committed
+.pypirc
+*pypirc*
